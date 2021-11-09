@@ -4,6 +4,12 @@ Reactive programming pe karib 10 video dekhe aur [ek sample project banaya githu
 
 [GIT-SCM software](https://github.com/git-for-windows/git/issues) ko acchi tarike se upyog kiya aaj aur iski command line vishshtaon ke baare men pata chala. ispe aur sodh karne ki awashyakta hai.
 
+kuchh vichar yogya prashan hai jaise ki database ke connection ko reactive kaise banaya jaaye, websocket aur javascript ke promise se bhi to ye suvidha grahak ko mil sakti hai browser pe.
+
+Dharatal pe upyogi cases @jitednra ke saath discuss karne hoge jaise ki cricket ka score board browser pe, running log file browser pe. stock prices screen.
+
+@jitednra ke saath rest api ki testing ke baare men aur baat karni padegi isse interview men rest ke prashno ka jawab dene men atam-vishwas badehga
+
 
 ### 2021-11-09  @ apoorv
 
