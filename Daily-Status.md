@@ -1,4 +1,4 @@
-### 2021-11-09 ### @ apoorv
+### 2021-11-09  @ apoorv
 
 put question from spreadsheet to interview question issues on git 
 
