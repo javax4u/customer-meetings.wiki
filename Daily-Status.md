@@ -1,8 +1,8 @@
 ### 2021-11-09  @ apoorv
 
-1. put question from spreadsheet to interview question issues on git       - **Done**
-2. Differance between URI and URL                                          - **Done**
-3. HTTP status code                                                        - **Done**
+1. put question from spreadsheet to interview question issues on git       - [Done ](https://github.com/javax4u/interview-questions/issues/29)
+2. Differance between URI and URL                                          - [Done ](https://github.com/javax4u/interview-questions/issues/22)
+3. HTTP status code                                                        - [Done](https://github.com/javax4u/interview-questions/issues/23)
 
 
 ### 2021-11-08- @javax4u
