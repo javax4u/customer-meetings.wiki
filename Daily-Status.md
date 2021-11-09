@@ -2,7 +2,7 @@
 
 1. put question from spreadsheet to interview question issues on git       - **Done**
 2. Differance between URI and URL                                          - **Done**
-3. HTTP status code                                                        -** Done **
+3. HTTP status code                                                        - **Done**
 
 
 ### 2021-11-08- @javax4u
