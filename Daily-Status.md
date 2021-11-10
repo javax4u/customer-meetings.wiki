@@ -1,3 +1,13 @@
+### 2021-11-10 @javax4u
+
+To understand git in better way I created sequence diagram of git commands on gliffy and uploaded it [here](https://github.com/javax4u/interview-questions/issues/41)
+
+With @Jitendra created an account on Azure cloud and tried to follow [this video](https://www.youtube.com/watch?v=NNjgt_8w9V4). This video will teach how to build and deploy spring boot application on Azure cloud directly from github. This could be good example of CICD. 
+
+Created an issue about it [here](https://github.com/javax4u/interview-questions/issues/89)
+
+Another thing is I will be attending meeting with INB in half an hour.
+
 ### 2021-11-09  @javax4u
 
 Reactive programming pe karib 10 video dekhe aur [ek sample project banaya github pe](https://github.com/javax4u/interview-questions/tree/master/poc/j2ee-spring-boot2-webflux).
