@@ -1,3 +1,7 @@
+### 2021-11-11 @javax4u
+
+Rupesh did some research in git commands like rebase, merge, branc renaming, tagging and lot others.
+
 ### 2021-11-10 @javax4u
 
 To understand git in better way I created sequence diagram of git commands on gliffy and uploaded it [here](https://github.com/javax4u/interview-questions/issues/41)
