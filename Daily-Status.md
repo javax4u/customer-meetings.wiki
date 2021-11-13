@@ -1,10 +1,17 @@
+### 2021-11-12 @javax4u
+
+Rupesh investigated GIT commands deeper and made one sample repository on github. [Link is here](https://github.com/javax4u/git-commands)
+With Jitendra had our weekly technical discussion meeting. Apoorv wanted to join but there was network issue from his side. He might be travelling simultaneously. 
+> Take away from yesterday meeting is first 30 minutes we spent on random and ad-hoc topics. Then we went on issues list. In next meeting we should go through issue list first then add ad-hoc issues in queue. 
+> One good thing was we were able to review each other answers. This will leave longer memory foot prints.
+
 ### 2021-11-11 @javax4u
 
-Rupesh did some research in git commands like rebase, merge, branc renaming, tagging and lot others.
+> Rupesh did some research in git commands like rebase, merge, branc renaming, tagging and lot others.
 
 ### 2021-11-10 @javax4u
 
-To understand git in better way I created sequence diagram of git commands on gliffy and uploaded it [here](https://github.com/javax4u/interview-questions/issues/41)
+> To understand git in better way I created sequence diagram of git commands on gliffy and uploaded it [here](https://github.com/javax4u/interview-questions/issues/41)
 
 With @Jitendra created an account on Azure cloud and tried to follow [this video](https://www.youtube.com/watch?v=NNjgt_8w9V4). This video will teach how to build and deploy spring boot application on Azure cloud directly from github. This could be good example of CICD. 
 
