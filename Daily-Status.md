@@ -3,7 +3,7 @@ ssl installation done on www7a.virtualdoxx.com , www7d.virtualdoxx.com , www7e.v
 problem - [4 certificate instead of 3 ](![image](https://user-images.githubusercontent.com/66588814/142822231-ae2dda54-1aa4-42fd-bb18-b4207b430c93.png)
 
 ### 2021-1-19 @ apoorv
-Using SQS 
+Using AWS SQS [ Simple Queue Service] for message send or received request 
 
 ### 2021-1-17 @ apoorv
 FTP pickup server from client has done.
