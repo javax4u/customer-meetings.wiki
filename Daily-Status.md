@@ -1,3 +1,24 @@
+### 2021-11-22 @ Rupesh
+Worked with Apoorv for SSL installation on production servers
+Watched some video on ElasticBeanStack
+
+### 2021-11-19 @ Rupesh
+Worked on git repository and designed some flow diagrams
+
+### 2021-11-18 @ Rupesh
+Worked with Apoorv for SSL installation on www6c
+Worked on git repository and designed some flow diagrams
+
+### 2021-11-17 @ Rupesh
+solved some interview questions
+
+### 2021-11-16 @ Rupesh
+made azure service bus but it failed so tried amazon SQS service and made one repository about it
+
+### 2021-11-15 @ Rupesh
+Attended couple of interviews
+
+
 ### 2021-11-22 @ apoorv
 ssl installation done on www7a.virtualdoxx.com , www7d.virtualdoxx.com , www7e.virtualdoxx.com , www6a.virtualdoxx.com 
 problem - [4 certificate instead of 3 ](![image](https://user-images.githubusercontent.com/66588814/142822231-ae2dda54-1aa4-42fd-bb18-b4207b430c93.png)
