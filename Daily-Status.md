@@ -1,5 +1,13 @@
-### 2021-11-13 @apoorv
-pending Error https://github.com/javax4u/vdoxx/issues/103
+### 2021-11-22 @ apoorv
+ssl installation done on www7a.virtualdoxx.com , www7d.virtualdoxx.com , www7e.virtualdoxx.com , www6a.virtualdoxx.com 
+problem - [4 certificate instead of 3 ](![image](https://user-images.githubusercontent.com/66588814/142822231-ae2dda54-1aa4-42fd-bb18-b4207b430c93.png)
+
+### 2021-1-19 @ apoorv
+Using SQS 
+
+### 2021-1-17 @ apoorv
+FTP pickup server from client has done.
+Hugh came back to leave that's why we did not use it FTP client but we made documentation for it . In future we use it 
 
 ### 2021-11-12 @javax4u
 
