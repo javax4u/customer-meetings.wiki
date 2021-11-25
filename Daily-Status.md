@@ -1,3 +1,28 @@
+### 2021-11-25 @ Rupesh
+Fixed SSL issue on dc and premium server because jboss-7 does not support .p12 format. 
+
+Attended interview for Gujarat . Questions were 
+   
+    Java is by reference or by value
+    Java-8 features
+	Lamda uses
+	How to define an interface as Functional interface
+	HashMap implementation
+	Spring boot features
+	@Conditional use
+	Types of dependency injection
+	Types of objest state in hibernate
+	Write Query for inner join when employee and manage is in same table
+	Query to count featch duplicate records
+	
+	
+	
+
+> 
+### 2021-11-24 @ Rupesh
+
+### 2021-11-23 @ Rupesh
+
 ### 2021-11-22 @ Rupesh
 Worked with Apoorv for SSL installation on production servers
 Watched some video on ElasticBeanStack
