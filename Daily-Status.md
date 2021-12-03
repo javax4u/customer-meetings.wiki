@@ -1,3 +1,36 @@
+
+***
+
+
+
+### 2021-11-03 @ Apoorv
+migation process by @rupesh on njcourt 
+
+### 2021-11-02 @ Apoorv
+
+made a vido regarding keystore conversion on youtube and also a video of less command 
+### 2021-11-01 @ Apoorv
+
+
+### 2021-11-30 @ Apoorv
+
+made a video of  git issues that sign in problem 
+
+### 2021-11-29 @ Apoorv
+  
+putting thumbnail on youtube video
+
+
+### 2021-11-26 @ Apoorv
+follow up the same ssl task
+
+### 2021-11-25 @ Apoorv
+ssl installtion done on `www7a.virtualdoxx.com`
+pending on` www7d.virtualdoxx.com , www7e.virtualdoxx.com and www6a.virtualdoxx.co`m
+
+
+
+
 ### 2021-11-25 @ Rupesh
 Fixed SSL issue on dc and premium server because jboss-7 does not support .p12 format. 
 
