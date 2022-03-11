@@ -1,4 +1,7 @@
 ## Mar-11-2022
+* @apoorv what is the github url which you are going to use to learn docker ? : 
+
+* @apoorv Why you dont need Jenkins to make a build for this site ?
 
 * How to list running and non-running container list in docker?
 
