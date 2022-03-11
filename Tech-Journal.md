@@ -3,7 +3,10 @@
 ==> https://github.com/apoorvpandey-ap/virtualdoxxindia-website
 
 * @apoorv Why you dont need Jenkins to make a build for this site ?
-== > Because its a CD(contains Delivered)
+
+    > Because its a CD(contains Delivered) 
+
+    >> What do you mean by contains Delivered, do you mean Content-Dlieveredy-Network CDN, where static pages and pictures of website are kept
 
 * How to list running and non-running container list in docker?
 
