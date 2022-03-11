@@ -7,7 +7,8 @@
     > Because its a CD(contains Delivered) 
 
     >> What do you mean by contains Delivered, do you mean Content-Delivery-Network CDN, where static pages and pictures of website are kept
-
+                                  
+    >>> It may be true 
 * How to list running and non-running container list in docker?
 
 * How to increase the memory size in container ?
