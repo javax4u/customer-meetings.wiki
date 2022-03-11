@@ -1,7 +1,9 @@
 ## Mar-11-2022
 * @apoorv what is the github url which you are going to use to learn docker ? : 
+==> https://github.com/apoorvpandey-ap/virtualdoxxindia-website
 
 * @apoorv Why you dont need Jenkins to make a build for this site ?
+== > Because its a CD(contains Delivered)
 
 * How to list running and non-running container list in docker?
 
