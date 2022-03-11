@@ -1,3 +1,15 @@
+## Mar-11-2022
+
+* How to list running and non-running container list in docker?
+
+* How to increase the memory size in container ?
+
+* How to change outbound port in docker ?
+
+* How to stop container ?
+
+* How to make a Jenkins pipe-line to fetch from github and build and put inside docker and start container .
+
 ## Mar-10-2022
 
 * Why do we have 8080 two times in below command 
