@@ -1,3 +1,14 @@
+## Mar-12-2022
+
+Prerequisite
+* command list from @jitendra
+* AWS login credentials
+* Ubuntu 4 GB creation
+* Dockerhub image-group links
+* port forwarding setup
+* expose kubernates machine name and port in AWS
+
+
 ## Mar-11-2022
 * @apoorv what is the github url which you are going to use to learn docker ? : 
 ==> https://github.com/apoorvpandey-ap/virtualdoxxindia-website
