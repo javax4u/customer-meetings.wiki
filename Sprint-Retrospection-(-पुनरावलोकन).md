@@ -1,5 +1,5 @@
-## April 23 Epic Planning
-Epic Planning. What you will achieve at JULY  END
+## April 23 
+### Epic Planning. What you will achieve at JULY  END
 
 At least make a connection between Git, Jenkins and Docker 
 Learn Yaml,Dockerfile syntex
@@ -13,13 +13,10 @@ rupesh kumarfinish 100 session of youtube movie reviews (oral practice with 0.5 
 New Flat Office Setup
 More videos on Youtube in Hindi. It means more common errors on youtube
 
-***
-April 23
+---
 
-
-
- 
-## April Second Half 
+###  Sprint Retrospection
+### April Second Half 
 1.  Kya Acha Raha  
 2.  kya Acha ho skta hai 
 3.  Kyar karte rahna chahiye
