@@ -1,4 +1,24 @@
-April 23 
+## April 23
+Epic Planning. What you will achieve at JULY  END
+
+At least make a connection between Git, Jenkins and Docker 
+Learn Yaml,Dockerfile syntex
+Crack at least one interview
+Take a free course of Jenkins,Docker,K8 Ansible from Udemy
+Wait loose 
+
+English improvement 
+rupesh kumarfinish 100 session of youtube movie reviews (oral practice with 0.5 speed) and put the completed youtube link in one email thread to apoorv pandey
+
+New Flat Office Setup
+More videos on Youtube in Hindi. It means more common errors on youtube
+
+***
+April 23
+
+
+
+ 
 ## April Second Half 
 1.  Kya Acha Raha  
 2.  kya Acha ho skta hai 
